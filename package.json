@@ -1,0 +1,26 @@
+{
+  "name": "hillcyper",
+  "version": "1.0.0",
+  "description": "Hill Cipher Encryption Tool",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "author": "Bhavani",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.13.3",
+    "electron-packager": "^17.1.2"
+  },
+  "build": {
+    "appId": "com.hillcyper.app",
+    "productName": "HillCipherTool",
+    "win": {
+      "target": "portable",
+      "sign": false
+    }
+  }
+}
+
